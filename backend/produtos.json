@@ -1,0 +1,27 @@
+[
+  {
+    "id": "c564b5cc-8b77-4e22-8ed1-89b503f83f60",
+    "nome": "Bola ",
+    "descricao": "Bola Futsal"
+  },
+  {
+    "id": "497d198e-1ab3-4a9a-8ede-6ea1de0f02df",
+    "nome": "Jogo ",
+    "descricao": "Jogo do ping e pong"
+  },
+  {
+    "id": "c4db2568-62af-44e7-b25f-647267f44a5b",
+    "nome": "Camisa ",
+    "descricao": "do timão com qualidade"
+  },
+  {
+    "id": "1df6d978-77ed-48ea-871b-2539b290d1c6",
+    "nome": "pano de prato",
+    "descricao": "com simbolo do sem mundial(parmeira)"
+  },
+  {
+    "id": "8a699ed3-da1f-4bf2-ba72-e24d3d7dd879",
+    "nome": "bola",
+    "descricao": "sla sla "
+  }
+]
